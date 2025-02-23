@@ -1,4 +1,7 @@
 # GPT オペレーター対応手順
+## Resources
+tools to use: 
+- VS code workspace 
 
 ## 1. 関連リソースの確認
 - **ドキュメント・情報収集**  
